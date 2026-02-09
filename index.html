@@ -1,133 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ibrahim Garden Tours | Kilimanjaro & Safari</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Swiper.js CSS -->
-  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/>
-  <!-- Swiper.js JS -->
-  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>WorldSports TV Max— Burudani Kiganjani Kwako</title>
+<link rel="icon" href="https://i.ibb.co/G3TfSSnj/file-0000000001f071fdb83ecee2fb19c448.png">
+<style>
+:root {
+  --bg:#0b1531;        /* dark blue background */
+  --card:#102249;      /* deep blue for cards */
+  --muted:#9bb3d1;     /* light blue-grey for text */
+  --accent:#1a73e8;    /* primary blue */
+  --accent2:#2a9df4;   /* lighter blue gradient */
+}
+body {
+  margin:0;
+  font-family:"Google Sans","Poppins",sans-serif;
+  background:var(--bg);
+  color:#e9eef6;
+}
+.wrap{max-width:960px;margin:0 auto;padding:18px}
+
+/* Header */
+.header {
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:14px;
+  background:var(--card);
+  padding:16px;
+  border-radius:16px;
+  box-shadow:0 3px 12px rgba(0,0,0,0.5);
+}
+.icon {
+  width:90px;height:90px;border-radius:22px;
+  background:url('https://i.ibb.co/G3TfSSnj/file-0000000001f071fdb83ecee2fb19c448.png') center/cover no-repeat;
+}
+.meta {
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+.meta h1 {margin:0;font-size:22px;font-weight:600;color:#ffffff;}
+.dev {color:var(--muted);font-size:13px;margin-top:4px;}
+.badges {display:flex;gap:10px;margin-top:10px;flex-wrap:wrap;}
+.badge {
+  background:rgba(255,255,255,0.08);
+  padding:6px 10px;
+  border-radius:999px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* Install button */
+.install-box {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+.install-btn {
+  background:linear-gradient(90deg,var(--accent),var(--accent2));
+  color:#fff;
+  padding:16px 40px;
+  border-radius:999px;
+  border:none;
+  font-size:18px;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:none;
+  box-shadow:0 4px 20px rgba(26,115,232,0.4);
+  transition:transform .2s, box-shadow .3s;
+}
+.install-btn:hover {
+  transform:scale(1.05);
+  box-shadow:0 6px 24px rgba(26,115,232,0.6);
+}
+.install-sub {font-size:12px;color:var(--muted);margin-top:4px;text-align:center;}
+
+/* Screenshots */
+.screens {
+  display:flex;
+  gap:14px;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+  margin-top:16px;
+  padding-bottom:8px;
+}
+.screens::-webkit-scrollbar{height:6px;}
+.screens::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.08);border-radius:10px;}
+.ss {
+  flex:0 0 140px;
+  height:280px;
+  background:#132d5c center/cover no-repeat;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.06);
+  transition:transform .3s;
+}
+.ss:hover{transform:scale(1.03);}
+
+/* Sections */
+.section {
+  background:rgba(255,255,255,0.05);
+  padding:16px;
+  border-radius:14px;
+  margin-top:18px;
+}
+.section h3 {margin:0 0 8px;color:#ffffff;}
+.pill {
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:999px;
+  padding:6px 10px;
+  color:var(--muted);
+  font-size:13px;
+  margin-right:6px;
+}
+
+/* Reviews */
+.review-list{display:flex;flex-direction:column;gap:12px;margin-top:12px;}
+.review{
+  background:rgba(255,255,255,0.03);
+  border-radius:10px;
+  padding:12px;
+}
+.review .head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.avatar{width:40px;height:40px;border-radius:50%;background:#1d3b73 center/cover no-repeat;}
+.rname{font-weight:600;}
+.rstars{color:#f4c150;margin-left:auto;}
+.rtext{margin-top:6px;font-size:14px;color:#dfe9f8;}
+.dev-reply{margin-top:8px;background:rgba(255,255,255,0.06);padding:8px;border-radius:8px;font-size:13px;color:var(--muted);}
+
+/* WhatsApp Floating Button */
+.whatsapp-btn {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background-color:#25D366;
+  color:white;
+  border-radius:50%;
+  width:60px;
+  height:60px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0 4px 12px rgba(0,0,0,0.3);
+  z-index:1000;
+  transition:transform .3s;
+}
+.whatsapp-btn:hover {transform:scale(1.1);}
+.whatsapp-btn img {width:32px;height:32px;}
+
+/* Footer */
+.footer {
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  padding:30px 0 20px;
+  margin-top:40px;
+  border-top:1px solid rgba(255,255,255,0.08);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width:1024px) {
+  .wrap {padding:16px;}
+  .meta h1 {font-size:20px;}
+  .install-btn {padding:14px 32px;}
+}
+@media (max-width:768px) {
+  .header {
+    flex-direction:column;
+    align-items:flex-start;
+    text-align:left;
+  }
+  .icon {
+    width:80px;
+    height:80px;
+  }
+  .install-box {
+    align-items:stretch;
+    width:100%;
+    margin-top:12px;
+  }
+  .install-btn {
+    width:100%;
+    text-align:center;
+    font-size:16px;
+  }
+  .screens {
+    gap:10px;
+  }
+  .ss {
+    flex:0 0 120px;
+    height:240px;
+  }
+}
+@media (max-width:480px) {
+  body {font-size:14px;}
+  .wrap {padding:12px;}
+  .header {padding:12px;gap:10px;}
+  .meta h1 {font-size:18px;}
+  .dev {font-size:12px;}
+  .badge {font-size:12px;padding:5px 8px;}
+  .install-btn {padding:12px 0;font-size:15px;}
+  .install-sub {font-size:11px;}
+  .ss {flex:0 0 100px;height:200px;}
+  .review .head {flex-direction:column;align-items:flex-start;}
+  .rstars {margin-left:0;}
+}
+</style>
 </head>
-<body class="bg-white text-gray-800">
+<body>
+<div class="wrap">
 
-<!-- Hero Section -->
-<section class="bg-cover bg-center" style="background-image: url('https://i.ibb.co/ymrMdS6M/Serengeti-National-Park-027-2x.jpg'); width: 360px; height: 200px;">
-  <div class="bg-black bg-opacity-50 w-full h-full flex flex-col justify-center items-center text-center px-4">
-    <h1 class="text-xl md:text-2xl font-bold text-white mb-2">Discover Unforgettable Adventures</h1>
-    <p class="text-sm md:text-lg text-white mb-4">Explore Tanzania's Stunning Landscapes</p>
-    <a href="mailto:Safariskilimanjaro02@gmail.com" class="bg-green-600 text-white px-4 py-2 rounded-full text-sm hover:bg-green-700 transition">Book Your Safari Now</a>
-  </div>
-</section>
-
-<!-- Image Slider BELOW Hero Section -->
-<section class="flex justify-center bg-gray-100 py-8">
-  <div class="swiper mySwiper w-[300px] h-[200px]">
-    <div class="swiper-wrapper">
-      <div class="swiper-slide">
-        <img src="https://i.ibb.co/5hK7BymY/banner-kilimanjaro-6-1.png" class="w-full h-full object-cover" alt="Slide 1" />
+  <!-- Header -->
+  <div class="header">
+    <div class="icon"></div>
+    <div class="meta">
+      <h1>WorldSports TV Max</h1>
+      <div class="dev">WorldSports MEDIA LTD · In-app purchases</div>
+      <div class="badges">
+        <div class="badge">⭐ 4.0 (21K reviews)</div>
+        <div class="badge">📦 6 MB</div>
+        <div class="badge">📥 50K+ downloads</div>
+        <div class="badge">3+</div>
       </div>
-      <div class="swiper-slide">
-        <img src="https://i.ibb.co/N2qnqk1T/safari-1.png" class="w-full h-full object-cover" alt="Slide 2" />
-      </div>
-      <div class="swiper-slide">
-        <img src="https://i.ibb.co/9kpBXm8F/banner-kilimanjaro-7.png" class="w-full h-full object-cover" alt="Slide 3" />
-      </div>
-      <div class="swiper-slide">
-        <img src="https://i.ibb.co/rhsdJb0/20250707-132721.png" class="w-full h-full object-cover" alt="Slide 4" />
-      </div>
+    </div>
+    <div class="install-box">
+      <a href="https://github.com/hassanal100/Soka-TV-Max-/raw/refs/heads/main/WorldSports%20TV.apk" class="install-btn">Install / Download</a>
+      <div class="install-sub">Streaming content · Offers in-app purchases</div>
     </div>
   </div>
-</section>
 
-<!-- Swiper JS Init -->
-<script>
-  var swiper = new Swiper(".mySwiper", {
-    loop: true,
-    autoplay: {
-      delay: 2000,
-      disableOnInteraction: false,
-    },
-  });
-</script>
+  <!-- Screenshots -->
+  <div class="screens">
+    <div class="ss" style="background-image:url('https://i.ibb.co/jvVpyqJz/Screenshot-20260209-180425.jpg')"></div>
+    <div class="ss" style="background-image:url('https://i.ibb.co/DDVZ6BrK/Screenshot-20260209-180446.jpg')"></div>
+    <div class="ss" style="background-image:url('https://i.ibb.co/3Y9TZH82/Screenshot-20260209-180434.jpg')"></div>
+    <div class="ss" style="background-image:url('https://i.ibb.co/3Y9TZH82/Screenshot-20260209-180434.jpg')"></div>
+  </div>
 
-<!-- About Us -->
-<section class="py-12 px-4 md:px-24 text-center">
-  <h2 class="text-3xl font-bold mb-4">About Us</h2>
-  <p class="text-gray-600 max-w-2xl mx-auto">Welcome to Ibrahim Garden Hostel Safari, your trusted partner in unforgettable African adventures. We are a passionate team of professional tour operators dedicated to showcasing the natural beauty, culture, and hidden treasures of Tanzania and East Africa.
-
-With years of experience in organizing personalized safaris, Kilimanjaro climbs, cultural tours, and beach holidays, we pride ourselves on offering authentic experiences that create lifelong memories. Our mission is to ensure every guest feels safe, inspired, and deeply connected to the destinations we explore together.
-
-At Ibrahim Garden Hostel Safari, we believe travel is not just about visiting new places, but about meaningful connections with people, wildlife, and landscapes. We guarantee exceptional service, knowledgeable local guides, and seamless travel planning from the moment you contact us to your journey back home.
-
-Join us today and discover Africa’s breathtaking beauty with a team that truly cares about your dreams.</p>
-</section>
-
-<!-- Packages -->
-<section id="packages" class="py-12 px-4 md:px-24 bg-gray-100">
-  <h2 class="text-3xl font-bold text-center mb-10">Our Safari & Trekking Packages</h2>
-  
-  <div class="grid md:grid-cols-3 gap-8">
-    <!-- Machame Route -->
-    <div class="bg-white shadow rounded-lg overflow-hidden">
-      <img src="https://i.ibb.co/9kcH4rnQ/images-45.jpg" alt="Kilimanjaro Route" class="w-full h-56 object-cover">
-      <div class="p-4">
-        <h3 class="text-xl font-bold mb-2">Kilimanjaro Route</h3>
-        <p class="text-gray-600 mb-4">At Ibrahim Garden Hostel  Safari, we extend a warm invitation to embark on a journey of a lifetime with us. We're not just a travel company; we're dream weavers, dedicated to turning your wildest adventures into unforgettable realities. Imagine traversing the sprawling savannahs of Tanzania, encountering majestic wildlife, or standing triumphantly at the summit of Mount Kilimanjaro. With our seasoned team of experts by your side, every step of your journey is guided by experience and passion. </p>
-        <a href="mailto:Safariskilimanjaro02@gmail.com" class="bg-green-600 text-white px-4 py-2 rounded">Book Now</a>
-      </div>
+  <!-- About -->
+  <div class="section">
+    <h3>About this app</h3>
+    <p style="color:var(--muted);margin-bottom:10px">
+      Entertainment for Everybody — World Sports TV Max brings live matches, highlights, and football talk shows straight to your device.
+      Watch the latest games, replays and enjoy curated sport content.
+    </p>
+    <div>
+      <span class="pill">#2 Top free in Entertainment</span>
+      <span class="pill">Streaming content</span>
+      <span class="pill">Contains ads</span>
     </div>
+  </div>
 
-    <!-- Machame Route -->
-    <div class="bg-white shadow rounded-lg overflow-hidden">
-      <img src="https://i.ibb.co/PZwD1gXz/banner-kilimanjaro-2-1.png" alt="Lemosho Route" class="w-full h-56 object-cover">
-      <div class="p-4">
-        <h3 class="text-xl font-bold mb-2">Machame Route</h3>
-        <p class="text-gray-600 mb-4">7 Days | 6 Nights
-       Tour Overview
-Embark on an exhilarating 6-day journey to the summit of Mount Kilimanjaro via the Machame Route, commonly known as the "Whiskey Route." Renowned for its stunning scenery and diverse landscapes, this route presents a challenging yet highly rewarding adventure for trekkers. Beginning in the lush rainforest at the base, the Machame Route traverses multiple climatic zones, offering breathtaking views and unique ecosystems along the way. With gradual acclimatization and expert guidance, this climb enhances your chances of reaching Uhuru Peak, the highest point in Africa.</p>
-        <a href="mailto:Safariskilimanjaro02@gmail.com" class="bg-green-600 text-white px-4 py-2 rounded">Book Now</a>
+  <!-- Reviews -->
+  <div class="section">
+    <h3>Ratings & reviews</h3>
+    <div class="review-list">
+      <div class="review">
+        <div class="head">
+          <div class="avatar" style="background-image:url('https://i.postimg.cc/SN1MNwG3/1761584071976.jpg')"></div>
+          <div class="rname">Abdulkhadir Kimaro</div>
+          <div class="rstars">★★★★★</div>
+        </div>
+        <div class="rtext">Nimependa Huduma Zenu na Bei zenu ni nafuu sana Hongereni kwa Huduma Bora Sports TV 👏</div>
+        <div class="dev-reply"><b>World Sports LTD</b> — Thanks for your feedback Abdulkhadir! (8/18/25)</div>
       </div>
-    </div>
 
-    <!-- Marangu Route -->
-    <div class="bg-white shadow rounded-lg overflow-hidden">
-      <img src="https://i.ibb.co/rhsdJb0/20250707-132721.png" alt="Marangu Route" class="w-full h-56 object-cover">
-      <div class="p-4">
-        <h3 class="text-xl font-bold mb-2">Marangu Route</h3>
-        <p class="text-gray-600 mb-4">Tour Overview
-Embark on a 6-day journey to the summit of Mount Kilimanjaro via the Marangu Route, the only route with hut accommodations, providing a more comfortable trekking experience. Known as the "Coca-Cola Route," Marangu offers diverse landscapes, from lush rainforests to alpine deserts. This extended itinerary includes an extra acclimatization day, improving your chances of reaching Uhuru Peak, Africa's highest point. With expert guides and a well-structured plan, this adventure is perfect for trekkers seeking a balanced and scenic climb.</p>
-        <a href="mailto:Safariskilimanjaro02@gmail.com" class="bg-green-600 text-white px-4 py-2 rounded">Book Now</a>
+      <div class="review">
+        <div class="head">
+          <div class="avatar" style="background-image:url('https://i.ibb.co/PGTKt5pb/1761584472728.jpg')"></div>
+          <div class="rname">Juma Mangaiko</div>
+          <div class="rstars">★☆☆☆☆</div>
+        </div>
+        <div class="rtext">Nimependa Bei zenu nzuri na App hipo safi Wakubwa Big up 🔥</div>
+      </div>
+
+      <div class="review">
+        <div class="head">
+          <div class="avatar" style="background-image:url('https://i.ibb.co/Kjy79KS1/1761584748489.jpg')"></div>
+          <div class="rname">Emanuel Nyoni</div>
+          <div class="rstars">★★★★★</div>
+        </div>
+        <div class="rtext">A great app 💯 nipo Kenya nawapata Vizuri uku Burudani Kiganjani 🔥🔥🔥🔥.</div>
       </div>
     </div>
   </div>
-</section>
 
-<!-- Call to Action -->
-<section class="py-12 bg-green-600 text-white text-center">
-  <h2 class="text-3xl font-bold mb-4">Ready to Start Your Adventure?</h2>
-  <a href="mailto:Safariskilimanjaro02@gmail.com" class="bg-white text-green-600 px-6 py-3 rounded-full text-lg">Book Now</a>
-</section>
-
-<!-- Footer -->
-<footer class="bg-gray-800 text-gray-300 py-8">
-  <div class="container mx-auto text-center">
-    <img src="https://i.ibb.co/yB4GB1kt/IMG-20250707-WA0007-1.jpg" alt="Ibrahim Garden Hostel" class="mx-auto mb-4 w-24">
-    <p>Contact us: +255 655 474 440 | Safariskilimanjaro02@gmail.com</p>
-    <div class="flex justify-center space-x-4 mt-4">
-      <a href="#"><img src="https://i.ibb.co/F4Vh5CQV/download-64.png" class="w-6"></a>
-      <a href="#"><img src="https://i.ibb.co/WWRcqFsB/download-66.png" class="w-6"></a>
-      <a href="#"><img src="https://i.ibb.co/6Jv6Dwnq/download-67.png" class="w-6"></a>
-    </div>
-    <p class="mt-4">&copy; 2025 Ibrahim Garden Tours. All rights reserved.</p>
+  <!-- Footer -->
+  <div class="footer">
+    © 2026 World Sports TV Max — All rights reserved.
   </div>
-</footer>
+
+</div>
 
 <!-- WhatsApp Floating Button -->
-<a href="https://wa.me/255655474440" target="_blank" class="fixed bottom-4 left-4 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-full shadow-lg flex items-center space-x-2">
-  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M20.52 3.48A11.77 11.77 0 0012 0C5.37 0 .11 5.27.11 11.79c0 2.08.55 4.13 1.6 5.92L0 24l6.42-1.68a11.89 11.89 0 005.57 1.42h.01c6.63 0 11.99-5.27 11.99-11.79 0-3.15-1.25-6.12-3.47-8.45zm-8.52 19.09h-.01a10.14 10.14 0 01-5.15-1.42l-.37-.22-3.81 1 1-3.71-.24-.38a9.88 9.88 0 01-1.55-5.3C2.97 6.1 7.02 2.1 12 2.1c2.68 0 5.2 1.04 7.07 2.92a9.9 9.9 0 012.93 7c0 5.46-4.45 9.91-9.99 9.91zm5.51-7.44c-.3-.15-1.76-.86-2.03-.95-.27-.1-.47-.15-.66.15s-.76.95-.93 1.14c-.17.2-.34.22-.63.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.51-1.79-1.68-2.09-.17-.3-.02-.46.13-.6.13-.13.3-.34.45-.5.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.66-1.61-.9-2.21-.24-.6-.48-.52-.66-.52h-.56c-.2 0-.52.07-.8.37s-1.05 1.03-1.05 2.5 1.08 2.89 1.23 3.09c.15.2 2.13 3.26 5.17 4.57.72.31 1.29.5 1.73.64.73.23 1.4.2 1.93.12.59-.09 1.76-.72 2.01-1.42.25-.69.25-1.28.17-1.42-.07-.15-.27-.22-.56-.37z"/></svg>
-  <span>Chat with us</span>
+<a href="https://wa.me/255746953199?text=Nahitaji%20App%20ya%20Soka%20TV" class="whatsapp-btn" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
 </a>
 
 </body>
